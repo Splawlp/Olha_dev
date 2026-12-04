@@ -36,8 +36,9 @@ I'm a self-taught frontend developer passionate about creating clean, accessible
 
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
-![AI](https://img.shields.io/badge/AI-Machine%20Learning-8A2BE2?style=for-the-badge&logo=tensorflow&logoColor=white)
-![Testing](https://img.shields.io/badge/Testing-Jest-C21325?style=for-the-badge&logo=jest&logoColor=white)
+![AI](https://img.shields.io/badge/AI--Assisted_Development-8A2BE2?style=for-the-badge&logo=githubcopilot&logoColor=white)
+![Jest](https://img.shields.io/badge/Jest-C21325?style=for-the-badge&logo=jest&logoColor=white)
+![Testing Library](https://img.shields.io/badge/Testing_Library-E33332?style=for-the-badge&logo=testinglibrary&logoColor=white)
 
 </div>
 
@@ -124,8 +125,9 @@ A movie search app. Look up any film, view its details, and add it to your perso
 
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
-![AI](https://img.shields.io/badge/AI-Machine%20Learning-8A2BE2?style=for-the-badge&logo=tensorflow&logoColor=white)
-![Testing](https://img.shields.io/badge/Testing-Jest-C21325?style=for-the-badge&logo=jest&logoColor=white)
+![AI](https://img.shields.io/badge/AI--Assisted_Development-8A2BE2?style=for-the-badge&logo=githubcopilot&logoColor=white)
+![Jest](https://img.shields.io/badge/Jest-C21325?style=for-the-badge&logo=jest&logoColor=white)
+![Testing Library](https://img.shields.io/badge/Testing_Library-E33332?style=for-the-badge&logo=testinglibrary&logoColor=white)
 
 </div>
 
