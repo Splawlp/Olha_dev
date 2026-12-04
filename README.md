@@ -71,8 +71,8 @@ A movie search app. Look up any film, view its details, and add it to your perso
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=rose_pine&hide_border=true)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=rose_pine&hide_border=true)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Splawlp&show_icons=true&theme=rose_pine&hide_border=true)
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Splawlp&layout=compact&theme=rose_pine&hide_border=true)
 
 </div>
 
