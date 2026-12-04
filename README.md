@@ -43,9 +43,29 @@ I'm a self-taught frontend developer passionate about creating clean, accessible
 
 ## 📂 Projects
 
-> 🚧 Portfolio is in progress — stay tuned! New projects are being added regularly.
+> 🚧 Portfolio is growing — new projects are added regularly.
 
 ---
+
+### 📓 Learning Journal
+A simple blog-style page where I write down what I learn along the way. Clean layout, easy to read, and a place to track my progress as a developer.
+
+🔗 [Live demo](https://learning-journale.netlify.app/)
+
+### 🔐 Password Randomizer
+A tool that generates random passwords in one click. Pick the settings you need and copy the result straight to the clipboard.
+
+🔗 [Live demo](https://randomizerforpasswords.netlify.app/)
+
+### 🍕 Restaurant Order App
+A simple ordering app for a pizza place. Browse the menu, add items to your order, and see your total update as you go.
+
+🔗 [Live demo](https://simplerestauranttapp.netlify.app/)
+
+### 🎬 Movie Search
+A movie search app. Look up any film, view its details, and add it to your personal watchlist to keep track of what to watch next.
+
+🔗 [Live demo](https://moviessearchingsite.netlify.app/)
 
 ## 📊 GitHub Stats
 
@@ -63,7 +83,7 @@ I'm a self-taught frontend developer passionate about creating clean, accessible
 <div align="center">
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/olga-budnik-1b658219a/)
-[![Telegram](https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](![olga_budnik](image.png))
+[![Telegram](https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/splawlp)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:olyabudnik10@gmail.com)
 
 </div>
@@ -118,18 +138,37 @@ I'm a self-taught frontend developer passionate about creating clean, accessible
 
 ## 📂 Проєкти
 
-> 🚧 Портфоліо в процесі створення — слідкуй за оновленнями! Нові проєкти додаються регулярно.
+> 🚧 Портфоліо поповнюється: нові проєкти додаю регулярно.
 
 ---
+
+### 📓 Learning Journal
+Проста сторінка у стилі блогу. Чистий дизайн, зручне читання й місце, де видно мій прогрес в розробниці.
+
+🔗 [Демо](https://learning-journale.netlify.app/)
+
+### 🔐 Генератор паролів
+Інструмент, який створює випадкові паролі одним кліком. Обираєш потрібні налаштування й копіюєш результат у буфер обміну.
+
+🔗 [Демо](https://randomizerforpasswords.netlify.app/)
+
+### 🍕 Застосунок для замовлення піци
+Простий застосунок для піцерії. Переглядаєш меню, додаєш страви до замовлення й одразу бачиш підсумкову суму.
+
+🔗 [Демо](https://simplerestauranttapp.netlify.app/)
+
+### 🎬 Пошук фільмів
+Застосунок для пошуку фільмів. Знаходиш будь-який фільм, дивишся інформацію про нього та додаєш у власний список «Хочу подивитися» (watchlist).
+
+🔗 [Демо](https://moviessearchingsite.netlify.app/)
 
 ## 📬 Зв'яжись зі мною
 
 <div align="center">
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/olga-budnik-1b658219a/)
-[![Telegram](https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](![olga_budnik](image.png))
+[![Telegram](https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/splawlp)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:olyabudnik10@gmail.com)
-
 </div>
 
 ---
