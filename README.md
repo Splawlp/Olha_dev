@@ -49,6 +49,10 @@ I'm a self-taught frontend developer passionate about creating clean, accessible
 > 🚧 Portfolio is growing — new projects are added regularly.
 
 ---
+### 🌿 My Start Page
+A Chrome extension that replaces the default new tab with my own dashboard. It brings together bookmark groups, a search bar and daily essentials like a clock, weather and a to-do list, with a different look every time I open the browser.
+
+🚧 In development, currently running locally. Built with HTML, CSS, JavaScript and Manifest V3.
 
 ### 📓 Learning Journal
 A simple blog-style page where I write down what I learn along the way. Clean layout, easy to read, and a place to track my progress as a developer.
@@ -138,6 +142,10 @@ A movie search app. Look up any film, view its details, and add it to your perso
 > 🚧 Портфоліо поповнюється: нові проєкти додаю регулярно.
 
 ---
+### 🌿 Стартова сторінка
+Розширення для Chrome, яке замінює стандартну нову вкладку власною панеллю. Тут зібрані групи закладок, пошук і щоденна інформація: годинник, погода, список справ. Дизайн щоразу інший, коли відкриваю браузер.
+
+🚧 У розробці, поки працює лише локально. Зроблено на HTML, CSS, JavaScript та Manifest V3.
 
 ### 📓 Learning Journal
 Проста сторінка у стилі блогу. Чистий дизайн, зручне читання й місце, де видно мій прогрес в розробниці.
