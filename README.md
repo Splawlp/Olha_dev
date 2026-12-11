@@ -54,10 +54,10 @@ A Chrome extension that replaces the default new tab with my own dashboard. It b
 
 🚧 In development, currently running locally. Built with HTML, CSS, JavaScript and Manifest V3.
 
-### 📓 Learning Journal
-A simple blog-style page where I write down what I learn along the way. Clean layout, easy to read, and a place to track my progress as a developer.
+### 🎬 Movie Search
+A movie search app. Look up any film, view its details, and add it to your personal watchlist to keep track of what to watch next.
 
-🔗 [Live demo](https://learning-journale.netlify.app/)
+🔗 [Live demo](https://moviessearchingsite.netlify.app/)
 
 ### 🔐 Password Randomizer
 A tool that generates random passwords in one click. Pick the settings you need and copy the result straight to the clipboard.
@@ -69,10 +69,10 @@ A simple ordering app for a pizza place. Browse the menu, add items to your orde
 
 🔗 [Live demo](https://simplerestauranttapp.netlify.app/)
 
-### 🎬 Movie Search
-A movie search app. Look up any film, view its details, and add it to your personal watchlist to keep track of what to watch next.
+### 📓 Learning Journal
+A simple blog-style page where I write down what I learn along the way. Clean layout, easy to read, and a place to track my progress as a developer.
 
-🔗 [Live demo](https://moviessearchingsite.netlify.app/)
+🔗 [Live demo](https://learning-journale.netlify.app/)
 
 ---
 
@@ -147,10 +147,10 @@ A movie search app. Look up any film, view its details, and add it to your perso
 
 🚧 У розробці, поки працює лише локально. Зроблено на HTML, CSS, JavaScript та Manifest V3.
 
-### 📓 Learning Journal
-Проста сторінка у стилі блогу. Чистий дизайн, зручне читання й місце, де видно мій прогрес в розробниці.
+### 🎬 Пошук фільмів
+Застосунок для пошуку фільмів. Знаходиш будь-який фільм, дивишся інформацію про нього та додаєш у власний список «Хочу подивитися» (watchlist).
 
-🔗 [Демо](https://learning-journale.netlify.app/)
+🔗 [Демо](https://moviessearchingsite.netlify.app/)
 
 ### 🔐 Генератор паролів
 Інструмент, який створює випадкові паролі одним кліком. Обираєш потрібні налаштування й копіюєш результат у буфер обміну.
@@ -162,10 +162,10 @@ A movie search app. Look up any film, view its details, and add it to your perso
 
 🔗 [Демо](https://simplerestauranttapp.netlify.app/)
 
-### 🎬 Пошук фільмів
-Застосунок для пошуку фільмів. Знаходиш будь-який фільм, дивишся інформацію про нього та додаєш у власний список «Хочу подивитися» (watchlist).
+### 📓 Learning Journal
+Проста сторінка у стилі блогу. Чистий дизайн, зручне читання й місце, де видно мій прогрес в розробниці.
 
-🔗 [Демо](https://moviessearchingsite.netlify.app/)
+🔗 [Демо](https://learning-journale.netlify.app/)
 
 ## 📬 Зв'яжись зі мною
 
